@@ -10,7 +10,7 @@ function App() {
   const handleRegister = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post("http://localhost:5000/register", { email, password });
+      const res = await axios.post("https://backend-new-6ig7.onrender.com/register", { email, password });
       setMsg(res.data);
     } catch (err) {
       setMsg("Error: " + err.message);
@@ -21,7 +21,7 @@ function App() {
   const handleLogin = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post("http://localhost:5000/login", { email, password });
+      const res = await axios.post("https://backend-new-6ig7.onrender.com/login", { email, password });
       setMsg(res.data);
     } catch (err) {
       setMsg("Error: " + err.message);
